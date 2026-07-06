@@ -1,0 +1,20 @@
+{
+    "name": "openviking-zcode-memory",
+    "version": "0.2.2-zcode",
+    "description": "Long-term semantic memory for ZCode, powered by OpenViking. Adapted from the Claude Code plugin: auto-recall relevant memories at session start, push user messages and assistant responses during conversations, and commit archives for VLM extraction.",
+    "author": {
+        "name": "OpenViking",
+        "url": "https://github.com/volcengine/OpenViking"
+    },
+    "repository": "https://github.com/a1461750564/openviking-zcode-memory",
+    "license": "Apache-2.0",
+    "keywords": [
+        "memory",
+        "openviking",
+        "semantic-search",
+        "long-term-memory",
+        "context-engine",
+        "zcode"
+    ],
+    "mcpServers": "./.mcp.json"
+}

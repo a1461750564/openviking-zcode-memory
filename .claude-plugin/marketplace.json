@@ -1,0 +1,15 @@
+{
+    "name": "openviking-plugins-local",
+    "description": "OpenViking plugins (local development)",
+    "owner": {
+        "name": "OpenViking"
+    },
+    "plugins": [
+        {
+            "name": "openviking-zcode-memory",
+            "description": "Long-term semantic memory for ZCode, powered by OpenViking",
+            "source": "./openviking-zcode-memory",
+            "category": "productivity"
+        }
+    ]
+}
